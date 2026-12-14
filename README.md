@@ -19,7 +19,7 @@ Aventura de acción, exploración y supervivencia en tercera persona, creada por
 
 - [Descargar para Windows x64](https://github.com/dragonprimordial12-netizen/Bestias-Genesis/releases/download/v14.0.0/BestiasGenesis-Windows-x64-v14.0.0.zip)
 - [Descargar para Android ARM64](https://github.com/dragonprimordial12-netizen/Bestias-Genesis/releases/download/v14.0.0/BestiasGenesis-Android-ARM64-v14.0.0.zip)
-- [Descargar el paquete HTML5](https://github.com/dragonprimordial12-netizen/Bestias-Genesis/releases/download/v14.0.0/BestiasGenesis-Newgrounds-HTML5-v14.0.0.zip) · [Jugar en Newgrounds](https://www.newgrounds.com/projects/games/8324090/preview)
+- [Descargar el paquete HTML5](https://github.com/dragonprimordial12-netizen/Bestias-Genesis/releases/download/v14.0.0/BestiasGenesis-Newgrounds-HTML5-v14.0.0.zip)
 - [Página en itch.io](https://dragonprimordial.itch.io/bestias-genesis)
 - [Ver todas las versiones](https://github.com/dragonprimordial12-netizen/Bestias-Genesis/releases)
 
