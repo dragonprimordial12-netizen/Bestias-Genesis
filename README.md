@@ -72,17 +72,15 @@ No necesitas instalar Godot para jugar. La partida y la progresión local se gua
 Cada bestia tiene habilidades y progresión propias, con avance hasta el nivel 20. Explora, combate contra criaturas y guardianes, y reúne materiales para fabricar armaduras.
 
 
-<p align="center">
-  <img src="capturas/galeria.png" alt="Bestias jugables de Bestias Génesis" width="100%">
-</p>
-
-| | | |
-| --- | --- | --- |
-| <img src="capturas/lagarto.png" alt="Lagarto" width="100%"> | <img src="capturas/abeja.png" alt="Abeja Reina" width="100%"> | <img src="capturas/dragon.png" alt="Dragón Primordial" width="100%"> |
-| <img src="capturas/escarabajo.png" alt="Escarabajo Bombardero" width="100%"> | <img src="capturas/pangolin.png" alt="Pangolín de Obsidiana" width="100%"> | <img src="capturas/lobo_alfa.png" alt="Lobo Alfa" width="100%"> |
-| <img src="capturas/ajolote.png" alt="Leviatán de las Mareas" width="100%"> | <img src="capturas/trex.png" alt="T-Rex Primordial" width="100%"> | <img src="capturas/origami.png" alt="Dragón Origami" width="100%"> |
-| <img src="capturas/arbol_ancestral.png" alt="Titán del Robledal" width="100%"> | <img src="capturas/orca.png" alt="Orca Abisal" width="100%"> | <img src="capturas/flesh.png" alt="Flesh, el Coloso Óseo" width="100%"> |
-| <img src="capturas/dientes_sable.png" alt="Dientes de Sable" width="100%"> | <img src="capturas/arana_soberana.jpg" alt="Araña Soberana" width="100%"> | <img src="capturas/tutorial_bienvenida.jpg" alt="Tutorial de bienvenida" width="100%"> |
+| | |
+| --- | --- |
+| <img src="capturas/lagarto.png" alt="Lagarto" width="100%"> | <img src="capturas/abeja.png" alt="Abeja Reina" width="100%"> |
+| <img src="capturas/dragon.png" alt="Dragón Primordial" width="100%"> | <img src="capturas/escarabajo.png" alt="Escarabajo Bombardero" width="100%"> |
+| <img src="capturas/pangolin.png" alt="Pangolín de Obsidiana" width="100%"> | <img src="capturas/lobo_alfa.png" alt="Lobo Alfa" width="100%"> |
+| <img src="capturas/ajolote.png" alt="Leviatán de las Mareas" width="100%"> | <img src="capturas/trex.png" alt="T-Rex Primordial" width="100%"> |
+| <img src="capturas/origami.png" alt="Dragón Origami" width="100%"> | <img src="capturas/arbol_ancestral.png" alt="Titán del Robledal" width="100%"> |
+| <img src="capturas/orca.png" alt="Orca Abisal" width="100%"> | <img src="capturas/flesh.png" alt="Flesh, el Coloso Óseo" width="100%"> |
+| <img src="capturas/dientes_sable.png" alt="Dientes de Sable" width="100%"> | <img src="capturas/arana_soberana.jpg" alt="Araña Soberana" width="100%"> |
 
 
 ## Controles de PC
